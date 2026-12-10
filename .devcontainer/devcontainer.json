@@ -4,5 +4,5 @@
   "runArgs": ["--shm-size=1g"],
   "forwardPorts": [7860],
   "portsAttributes": { "7860": { "label": "nexus-engine", "visibility": "public" } },
-  "postStartCommand": "nohup bash /workspaces/nexus-engine/devstart.sh > /tmp/devstart-boot.log 2>&1 &"
+  "postStartCommand": "cd /app && setsid bash -c 'bash start.sh --port 7860 > /tmp/nexus-engine.log 2>&1' < /dev/null &"
 }

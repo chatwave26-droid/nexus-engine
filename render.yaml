@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: nexus-engine
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeploy: false
+    envVars:
+      - key: NEXUS_ENGINE_TOKEN
+        sync: false
