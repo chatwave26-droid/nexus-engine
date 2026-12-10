@@ -1,0 +1,8 @@
+{
+  "name": "nexus-engine",
+  "build": { "dockerfile": "../Dockerfile", "context": ".." },
+  "runArgs": ["--shm-size=1g"],
+  "forwardPorts": [7860],
+  "portsAttributes": { "7860": { "label": "nexus-engine", "visibility": "public" } },
+  "postStartCommand": "nohup bash start.sh --port 7860 > /tmp/nexus-engine.log 2>&1 &"
+}

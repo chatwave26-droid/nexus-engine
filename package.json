@@ -1,0 +1,14 @@
+{
+  "name": "nexus-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NEXUS ONE virtual computer engine: desktop WebSocket protocol, noVNC bridge, computer tools",
+  "scripts": {
+    "start": "bash start.sh",
+    "test": "node engine_test.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.23.2"
+  }
+}
